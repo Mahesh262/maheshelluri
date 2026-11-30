@@ -38,7 +38,13 @@ export default function ContactForm({ initialService = "SEO" }) {
       if (window.fbq) {
   window.fbq('track', 'Lead');
 }
-
+// 2. GTM Data Layer Push for Google Ads / GA4 Conversion
+      if (window.dataLayer) {
+        window.dataLayer.push({
+          'event': 'form_submission',
+          'form_name': 'digital_marketing_contact'
+        });
+      }
       navigate("/thank-you", {
         state: { submitted: true },
       });
