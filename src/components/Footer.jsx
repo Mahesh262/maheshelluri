@@ -27,6 +27,8 @@ export default function Footer() {
             <Link to="/skills">Expertise</Link>
             <Link to="/services">Services</Link>
             <Link to="/contact">Contact</Link>
+            <Link to="/privacy-policy">Privacy</Link>
+            <Link to ="/terms-and-conditions">Terms & Condtions</Link>
           </div>
 
           <div>

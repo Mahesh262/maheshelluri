@@ -13,6 +13,7 @@
 @import './style/services.css';
 @import './style/contact-main.css';
 @import './style/PageLoader.css';
+@import './style/LegalPages.css';
 
 :root {
   font-family: 'Inter', sans-serif;

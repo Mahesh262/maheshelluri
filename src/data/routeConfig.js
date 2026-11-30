@@ -8,6 +8,14 @@ export const pageRoutes = [
   { path: "/services", component: lazy(() => import("../pages/Services.jsx")) },
   { path: "/contact", component: lazy(() => import("../pages/Contact.jsx")) },
   { path: "/Thankyou", component: lazy(() => import("../pages/ThankYou.jsx")) },
+  {
+    path: "/privacy-policy",
+    component: lazy(() => import("../pages/PrivacyPolicy.jsx")),
+  },
+  {
+    path: "/terms-and-conditions",
+    component: lazy(() => import("../pages/TermsConditions.jsx")),
+  },
 ];
 
 export const staticRoutes = pageRoutes.map((route) => route.path);

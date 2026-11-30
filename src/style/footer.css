@@ -97,3 +97,25 @@
 .cinema-footer-bottom a {
   text-decoration: none;
 }
+.footer-legal-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.footer-legal-links h4 {
+  margin-bottom: 5px;
+}
+
+.footer-legal-links a {
+  color: inherit;
+  text-decoration: none;
+  opacity: 0.65;
+  font-size: 14px;
+  transition: opacity 0.3s ease;
+}
+
+.footer-legal-links a:hover {
+  opacity: 1;
+}
